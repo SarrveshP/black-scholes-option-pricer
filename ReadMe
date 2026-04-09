@@ -1,0 +1,38 @@
+# 📊 Black-Scholes Option Pricing Tool
+
+A Python-based financial analytics application that implements the **Black-Scholes model** to price European call and put options. This project includes interactive visualizations and sensitivity analysis to understand the impact of key market parameters.
+
+---
+
+## 🚀 Features
+
+- 📈 Calculate **European Call and Put option prices**
+- 📊 Visualize:
+  - Option Price vs Stock Price
+  - Option Price vs Volatility
+- ⚙️ Interactive UI built using **Streamlit**
+- 🔍 Sensitivity analysis using **Delta (Δ)**
+- 🧮 Efficient numerical computation using **NumPy & SciPy**
+
+---
+
+## 🧠 Concepts Covered
+
+- Black-Scholes Option Pricing Model  
+- Financial Derivatives (Options)  
+- Normal Distribution & Probability  
+- Risk Sensitivity (Greeks)  
+
+---
+
+## 🛠️ Tech Stack
+
+- Python  
+- NumPy  
+- SciPy  
+- Matplotlib  
+- Streamlit  
+
+---
+
+## 📂 Project Structure
